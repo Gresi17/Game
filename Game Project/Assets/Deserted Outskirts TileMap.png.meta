@@ -54,7 +54,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 31
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -109,7 +109,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 32
+        y: 96
         width: 32
         height: 32
       alignment: 0
@@ -131,7 +131,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 32
+        y: 96
         width: 32
         height: 32
       alignment: 0
@@ -153,7 +153,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 64
-        y: 32
+        y: 96
         width: 32
         height: 32
       alignment: 0
@@ -164,8 +164,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 334bf59a7abaadc4097d97f2f2e6a051
-      internalID: -793441841
+      spriteID: 27455387fd1633d4da2148e63833517c
+      internalID: 1529386895
       vertices: []
       indices: 
       edges: []
@@ -175,7 +175,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 96
-        y: 32
+        y: 96
         width: 32
         height: 32
       alignment: 0
@@ -186,8 +186,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8247c9c6a60dec349a1221e3cb8624ed
-      internalID: 1585391627
+      spriteID: c68b7acb43b05d84782a7e155b40d691
+      internalID: -502365866
       vertices: []
       indices: 
       edges: []
@@ -197,6 +197,182 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a45c752f3e84914381b7aa4827a266d
+      internalID: -352908667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deserted Outskirts TileMap_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcafe275da0d9384398c0f0d866f2d0a
+      internalID: 1365105747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deserted Outskirts TileMap_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14dd1347f447e7145b6cd261359224f9
+      internalID: 1007872432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deserted Outskirts TileMap_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6b8ff9616736fc4e804f456548c2d1c
+      internalID: -904355888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deserted Outskirts TileMap_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 754097bd87263ae4f9a988d980534658
+      internalID: -75736256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deserted Outskirts TileMap_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5917a7c541c2e54faf88e5e6d189c0c
+      internalID: 1755339691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deserted Outskirts TileMap_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ecd8324d67b9174cb02edfb886eb7f6
+      internalID: -1327441971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deserted Outskirts TileMap_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ef17420928932e4fadc1b376849df24
+      internalID: -904145501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deserted Outskirts TileMap_12
+      rect:
+        serializedVersion: 2
+        x: 128
         y: 32
         width: 32
         height: 32
@@ -208,14 +384,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 31087c38b6b69a545b8757e455052d19
-      internalID: -603505200
+      spriteID: 75628b24a86ff884eb9c687de4315c7c
+      internalID: -1112113287
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Deserted Outskirts TileMap_5
+      name: Deserted Outskirts TileMap_13
       rect:
         serializedVersion: 2
         x: 160
@@ -230,102 +406,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ec5e5324ece559a44bda16416fc8e719
-      internalID: 1963724554
+      spriteID: f5d6082aedd725e4ab9a1c7c032f20d6
+      internalID: 1717649735
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Deserted Outskirts TileMap_6
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 32
-        height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a17f871f6f7f3da4d8fc43b46cc79ba5
-      internalID: 1209439555
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Deserted Outskirts TileMap_7
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 0
-        width: 32
-        height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 2308193d753a0974590f35703be8a172
-      internalID: -451789169
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Deserted Outskirts TileMap_8
-      rect:
-        serializedVersion: 2
-        x: 64
-        y: 0
-        width: 32
-        height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b4a086e6dcedf2943a1cdd54826d5bca
-      internalID: -736231859
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Deserted Outskirts TileMap_9
-      rect:
-        serializedVersion: 2
-        x: 96
-        y: 0
-        width: 32
-        height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 80f3bcbde0a037a438d440d9930c8634
-      internalID: -1722751376
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Deserted Outskirts TileMap_10
+      name: Deserted Outskirts TileMap_14
       rect:
         serializedVersion: 2
         x: 128
@@ -340,14 +428,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9cb841673f9c578429fccba73bf293aa
-      internalID: -2099501857
+      spriteID: 9c3ab098d368b754c8ecba8bb32aac89
+      internalID: -1199256273
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Deserted Outskirts TileMap_11
+      name: Deserted Outskirts TileMap_15
       rect:
         serializedVersion: 2
         x: 160
@@ -362,8 +450,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3dce26b1c7b2b104395a22b3b5ea2ab7
-      internalID: 16757879
+      spriteID: 440137b912498a642b77068e688027ed
+      internalID: 222597121
       vertices: []
       indices: 
       edges: []
@@ -372,7 +460,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: de83d783f258d494a8bedd4aa65788c3
     internalID: 0
     vertices: []
     indices: 
@@ -386,16 +474,20 @@ TextureImporter:
     nameFileIdTable:
       Deserted Outskirts TileMap_0: 4224641711656725919
       Deserted Outskirts TileMap_1: -5259674937624651436
-      Deserted Outskirts TileMap_10: -2099501857
-      Deserted Outskirts TileMap_11: 16757879
-      Deserted Outskirts TileMap_2: -793441841
-      Deserted Outskirts TileMap_3: 1585391627
-      Deserted Outskirts TileMap_4: -603505200
-      Deserted Outskirts TileMap_5: 1963724554
-      Deserted Outskirts TileMap_6: 1209439555
-      Deserted Outskirts TileMap_7: -451789169
-      Deserted Outskirts TileMap_8: -736231859
-      Deserted Outskirts TileMap_9: -1722751376
+      Deserted Outskirts TileMap_10: -1327441971
+      Deserted Outskirts TileMap_11: -904145501
+      Deserted Outskirts TileMap_12: -1112113287
+      Deserted Outskirts TileMap_13: 1717649735
+      Deserted Outskirts TileMap_14: -1199256273
+      Deserted Outskirts TileMap_15: 222597121
+      Deserted Outskirts TileMap_2: 1529386895
+      Deserted Outskirts TileMap_3: -502365866
+      Deserted Outskirts TileMap_4: -352908667
+      Deserted Outskirts TileMap_5: 1365105747
+      Deserted Outskirts TileMap_6: 1007872432
+      Deserted Outskirts TileMap_7: -904355888
+      Deserted Outskirts TileMap_8: -75736256
+      Deserted Outskirts TileMap_9: 1755339691
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

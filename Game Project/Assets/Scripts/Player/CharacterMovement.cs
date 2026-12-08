@@ -2,14 +2,15 @@ using UnityEngine;
 
 public class CharacterMovement : MonoBehaviour
 {
+    private float horizontal;
     public float MoveSpeed = 5f;
     public float jumpForce = 5f;
-    public Transform groundCheck;
     public float groundCheckRadius = 0.2f;
-    public LayerMask groundlayer;
-
-    private Rigidbody2D rb;
+    private bool isFacingRight = true;
     public bool isGrounded;
+    [SerializeField] public Transform groundCheck;
+    [SerializeField] public LayerMask CollisionBox;
+    [SerializeField] private Rigidbody2D rb;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -19,17 +20,34 @@ public class CharacterMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        float moveInput = Input.GetAxis("Horizontal");  //gets horizontal input like a or d
-        rb.linearVelocity = new Vector2(moveInput * MoveSpeed, rb.linearVelocity.y);
+        horizontal = Input.GetAxis("Horizontal");
+        rb.linearVelocity = new Vector2(horizontal * MoveSpeed, rb.linearVelocity.y);
+        
 
+        Flip();
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+        }
+        if(Input.GetKeyUp(KeyCode.Space) && rb.linearVelocity.y > 0f)
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * 0.5f);
         }
     }
 
     private void FixedUpdate()
     {
-        isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundlayer);  //Determines if the player is on the ground
+        isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, CollisionBox);  //Determines if the player is on the ground
+    }
+
+    private void Flip()
+    {
+        if(isFacingRight && horizontal < 0f || !isFacingRight && horizontal > 0f)
+        {
+            isFacingRight = !isFacingRight;
+            Vector3 localScale = transform.localScale;
+            localScale.x *= -1f;
+            transform.localScale = localScale;
+        }
     }
 }
