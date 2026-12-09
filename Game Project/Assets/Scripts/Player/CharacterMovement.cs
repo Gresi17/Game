@@ -11,7 +11,8 @@ public class CharacterMovement : MonoBehaviour
     [SerializeField] public Transform groundCheck;
     [SerializeField] public LayerMask CollisionBox;
     [SerializeField] private Rigidbody2D rb;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] private Animator animator;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>(); //Gets the rigidbody2D, the character collisonbox
@@ -32,6 +33,15 @@ public class CharacterMovement : MonoBehaviour
         if(Input.GetKeyUp(KeyCode.Space) && rb.linearVelocity.y > 0f)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * 0.5f);
+        }
+
+        if (horizontal != 0)
+        {
+            animator.SetBool("isRunning", true);
+
+        } else
+        {
+            animator.SetBool("isRunning", false);
         }
     }
 
