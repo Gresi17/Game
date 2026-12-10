@@ -1204,7 +1204,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Camera
   followSpeed: 2
-  cameraDistance: -12
+  cameraDistance: -13
   Target: {fileID: 599210093}
 --- !u!1 &410087039
 GameObject:
@@ -1403,7 +1403,7 @@ SpriteRenderer:
   m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4456296773803519650, guid: c89233f04736c0b45a8f7451c8ad9b7d, type: 3}
+  m_Sprite: {fileID: -6668079206968731861, guid: 2cf9228f3b7b3a84fa6df5099c6e03b3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1445,7 +1445,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 1.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1494,8 +1494,8 @@ BoxCollider2D:
   m_Offset: {x: -0.008854806, y: -0.014530599}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.50364906, y: 0.49649712}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 0.75, y: 0.96875}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -1516,7 +1516,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterMovement
   MoveSpeed: 5
-  jumpForce: 6.5
+  jumpForce: 7
   groundCheckRadius: 0.2
   isGrounded: 1
   groundCheck: {fileID: 191667953}

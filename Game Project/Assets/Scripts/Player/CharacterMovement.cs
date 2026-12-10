@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class CharacterMovement : MonoBehaviour
@@ -21,20 +22,22 @@ public class CharacterMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        //Left Right movement and flip
         horizontal = Input.GetAxis("Horizontal");
         rb.linearVelocity = new Vector2(horizontal * MoveSpeed, rb.linearVelocity.y);
-        
-
         Flip();
-        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+
+        //Jump
+        if (Input.GetButtonDown("Jump") && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
         }
-        if(Input.GetKeyUp(KeyCode.Space) && rb.linearVelocity.y > 0f)
+        if(Input.GetButtonUp("Jump") && rb.linearVelocity.y > 0f)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * 0.5f);
         }
 
+        //Animation controls
         if (horizontal != 0)
         {
             animator.SetBool("isRunning", true);
@@ -43,6 +46,16 @@ public class CharacterMovement : MonoBehaviour
         {
             animator.SetBool("isRunning", false);
         }
+        
+        animator.SetBool("grounded", isGrounded);
+
+        animator.SetFloat("yVelocity", rb.linearVelocity.y);
+
+        if (Input.GetButton("Fire1"))
+        {
+            animator.SetBool("isAttacking", true);
+        }
+
     }
 
     private void FixedUpdate()
@@ -59,5 +72,10 @@ public class CharacterMovement : MonoBehaviour
             localScale.x *= -1f;
             transform.localScale = localScale;
         }
+    }
+
+    private void stopAttack()
+    {
+        animator.SetBool("isAttacking", false);
     }
 }
